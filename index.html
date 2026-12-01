@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tecnológico Nacional de México</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==============================
+       ENCABEZADO
+       ============================== -->
+  <header>
+
+    <!-- BARRA GOBIERNO -->
+    <div class="government-bar container-fluid">
+      <div class="government-brand">
+        <img src="sep.png" alt="Gobierno de México">
+      </div>
+
+      <nav>
+        <a href="#">Trámites</a>
+        <a href="#">Gobierno</a>
+        <a href="#">⌄</a>
+      </nav>
+    </div>
+
+    <!-- IDENTIDAD -->
+    <div class="identity-row container-fluid">
+      <div class="brands">
+        <div class="education">
+          <img src="educacion.jpg" alt="Educación Secretaría de Educación Pública">
+        </div>
+      </div>
+
+      <span class="divider"></span>
+
+      <div class="tecnm-mark">
+        <img src="tecnm.png" alt="Tecnológico Nacional de México">
+      </div>
+
+      <div class="quick-actions">
+        <span><img src="microsoft-team.png" alt="Microsoft Teams" title="Microsoft Teams"></span>
+        <span><img src="correo-institucional.jpg" alt="Correo Institucional" title="Correo Institucional"></span>
+        <span><img src="calendario.jpg" alt="Calendario" title="Calendario institucional"></span>
+        <span><img src="mandarin.png" alt="Chino" title="Mandarín"></span>
+        <span><img src="us.png" alt="Inglés" title="Inglés"></span>
+        <span><img src="francia.png" alt="Francés" title="Francés"></span>
+        <span><img src="mexico.png" alt="Español" title="Español"></span>
+        <span><img src="accesabilidad.png" alt="Accesibilidad" title="Accesibilidad"></span>
+        <span><img src="contraste.png" alt="Contraste" title="Contraste"></span>
+
+        <a href="#" id="aumentarTexto" title="Aumentar tamaño de texto">A+</a>
+        <a href="#" id="disminuirTexto" title="Disminuir tamaño de texto">A-</a>
+        <a href="#" id="textoNormal" title="Tamaño normal del texto">A</a>
+      </div>
+    </div>
+
+    <!-- MENÚ SECUNDARIO -->
+    <div class="utility-row container-fluid">
+      <input type="search" placeholder="Buscar">
+
+      <nav>
+
+        <!-- ALUMNOS -->
+        <div class="dropdown-alumnos">
+          <a href="alumnos.html" id="botonAlumnos">Alumnos ▾</a>
+          <div class="menu-alumnos" id="menuAlumnos">
+            <a href="servicio-social.html">Servicio social</a>
+            <a href="titulacion.html">Titulación</a>
+            <a href="titulo-cedula.html">Título y cédula</a>
+            <a href="seguro-estudiantes.html">Seguro a estudiantes</a>
+          </div>
+        </div>
+
+        <a href="#">Académicos</a>
+
+        <!-- EGRESADOS -->
+        <div class="dropdown-egresados">
+          <a href="#" id="botonEgresados">Egresados ▾</a>
+          <div class="menu-egresados" id="menuEgresados">
+            <a href="#">Empleadores MCA</a>
+          </div>
+        </div>
+
+        <!-- PROTECCIÓN DE DATOS -->
+        <div class="dropdown-proteccion">
+          <a href="#" id="botonProteccion">
+            Protección de Datos Personales <span class="flecha-menu"></span>
+          </a>
+          <div class="menu-proteccion" id="menuProteccion">
+            <a href="#">Avisos de privacidad</a>
+            <a href="#">Infografía</a>
+          </div>
+        </div>
+
+        <a href="#">Transparencia TecNM</a>
+      </nav>
+    </div>
+
+    <!-- MENÚ PRINCIPAL -->
+    <nav class="main-nav navbar navbar-expand-lg">
+
+      <a href="index.html" class="home">⌂</a>
+
+      <!-- CONÓCENOS -->
+      <div class="menu-conocenos">
+        <a href="#" class="conocenos-btn">Conócenos ▾</a>
+        <div class="submenu-conocenos">
+          <a href="mision-vision.html">Misión y visión</a>
+          <a href="#">Nuestra historia</a>
+          <a href="#">Organigrama</a>
+          <a href="#">Repositorios</a>
+          <a href="#">Bienestar Psicosocial</a>
+          <a href="#">Preguntas frecuentes</a>
+          <a href="#">Histórico de noticias</a>
+        </div>
+      </div>
+
+      <a href="#">Admisión</a>
+
+      <!-- CARRERAS -->
+      <div class="dropdown">
+        <a href="#">Carreras ▾</a>
+        <div class="dropdown-content">
+          <a href="#">Licenciaturas</a>
+          <a href="#">Especialidades</a>
+          <a href="#">Maestrías en Administración</a>
+          <a href="#">Maestría en Ciencia de Alimentos</a>
+          <a href="#">Maestría en Economía Social y Solidaria</a>
+        </div>
+      </div>
+
+      <!-- INVESTIGACIÓN -->
+      <div class="dropdown">
+        <a href="#">Investigación ▾</a>
+        <div class="dropdown-content">
+          <a href="#">Publicaciones</a>
+        </div>
+      </div>
+
+      <!-- REGLAMENTOS -->
+      <div class="dropdown">
+        <a href="#">Reglamentos ▾</a>
+        <div class="dropdown-content">
+          <a href="#">Reglamentos internos</a>
+          <a href="#">Documentos administrativos</a>
+        </div>
+      </div>
+
+      <!-- SGC -->
+      <div class="dropdown">
+        <a href="#">SGC ▾</a>
+        <div class="dropdown-content">
+          <a href="#">Presentación SGC</a>
+          <a href="#">Buzón de quejas</a>
+          <a href="#">Tutoría Buzón de quejas</a>
+        </div>
+      </div>
+
+      <a href="https://login.microsoftonline.com/">E-Mail</a>
+      <a href="#">Moodle</a>
+      <a href="https://elibro.net/es/lc/tuxtepec/login_usuario/" target="_blank">E-Libro</a>
+      <a href="#">Certificación</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ==============================
+       CARRUSEL PRINCIPAL
+       ============================== -->
+  <main class="hero container-fluid">
+
+    <section class="hero-photo">
+
+      <div class="carrusel">
+        <div class="carrusel-imagenes">
+          <img src="principal1.png" alt="Imagen principal 1">
+          <img src="principal2.png" alt="Imagen principal 2">
+          <img src="principal3.png" alt="Imagen principal 3">
+          <img src="principal4.png" alt="Imagen principal 4">
+          <img src="principal5.png" alt="Imagen principal 5">
+          <img src="principal6.png" alt="Imagen principal 6">
+          <img src="principal7.png" alt="Imagen principal 7">
+          <img src="principal8.png" alt="Imagen principal 8">
+          <img src="principal9.png" alt="Imagen principal 9">
+          <img src="principal10.png" alt="Imagen principal 10">
+          <img src="principal11.png" alt="Imagen principal 11">
+          <img src="principal12.png" alt="Imagen principal 12">
+          <img src="principal13.png" alt="Imagen principal 13">
+          <img src="principal14.png" alt="Imagen principal 14">
+          <img src="principal15.png" alt="Imagen principal 15">
+          <img src="principal16.png" alt="Imagen principal 16">
+        </div>
+
+        <div class="indicadores">
+          <button onclick="mostrarImagen(0)"></button>
+          <button onclick="mostrarImagen(1)"></button>
+          <button onclick="mostrarImagen(2)"></button>
+          <button onclick="mostrarImagen(3)"></button>
+          <button onclick="mostrarImagen(4)"></button>
+          <button onclick="mostrarImagen(5)"></button>
+          <button onclick="mostrarImagen(6)"></button>
+          <button onclick="mostrarImagen(7)"></button>
+          <button onclick="mostrarImagen(8)"></button>
+          <button onclick="mostrarImagen(9)"></button>
+          <button onclick="mostrarImagen(10)"></button>
+          <button onclick="mostrarImagen(11)"></button>
+          <button onclick="mostrarImagen(12)"></button>
+          <button onclick="mostrarImagen(13)"></button>
+          <button onclick="mostrarImagen(14)"></button>
+          <button onclick="mostrarImagen(15)"></button>
+        </div>
+      </div>
+
+      <!-- TARJETA DE EMPLEO -->
+      <div class="employment-card">
+        <div class="employment-card-contenido">
+
+          <div class="employment-texto">
+            <h3>
+              <span class="employment-icono">◎</span>
+              ¡Ingresa al mundo laboral!
+            </h3>
+            <p>Vacantes para becarios, prácticas, recién egresados y más</p>
+          </div>
+
+          <div class="employment-imagen">
+            <img src="chica-corriendo.png" alt="Persona corriendo al trabajo">
+          </div>
+
+        </div>
+
+        <a href="#" class="employment-boton">VER VACANTES</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       SECCIÓN COMUNICACIÓN
+       ============================== -->
+  <section class="seccion-comunicacion">
+
+    <h2>Comunicación</h2>
+
+    <div class="contenedor-noticias">
+
+      <button class="flecha-noticias izquierda" onclick="moverNoticias(-1)">‹</button>
+
+      <div class="noticias-carrusel" id="noticiasCarrusel">
+
+        <article class="noticia">
+          <img src="noticia1.png" alt="Equipamiento Nuevo para la Extensión de La Bonita">
+          <div class="fecha-noticia">22 AGO</div>
+          <p>Equipamiento Nuevo para la Extensión de La Bonita</p>
+          <button onclick="abrirNoticia(0)">LEER MÁS</button>
+        </article>
+
+        <article class="noticia">
+          <img src="noticia2.png" alt="Inicio presencial">
+          <div class="fecha-noticia">22 AGO</div>
+          <p>INICIO PRESENCIAL DE LA MODALIDAD ESCOLARIZADA-SABATINA</p>
+          <button onclick="abrirNoticia(1)">LEER MÁS</button>
+        </article>
+
+        <article class="noticia">
+          <img src="noticia3.png" alt="Recepción de documentos">
+          <div class="fecha-noticia">25 AGO</div>
+          <p>Fechas para Recepción de Documentos Correspondientes a la Elaboración del Certificado</p>
+          <button onclick="abrirNoticia(2)">LEER MÁS</button>
+        </article>
+
+        <article class="noticia">
+          <img src="noticia4.png" alt="Firma de acuerdo">
+          <div class="fecha-noticia">27 AGO</div>
+          <p>Firma de Acuerdo de Vinculación Institucional con el Museo Antropológico de Xalapa</p>
+          <button onclick="abrirNoticia(3)">LEER MÁS</button>
+        </article>
+
+        <article class="noticia">
+          <img src="noticia5.png" alt="Noticia institucional">
+          <div class="fecha-noticia">28 AGO</div>
+          <p>Nueva información del Tecnológico Nacional de México</p>
+          <button onclick="abrirNoticia(4)">LEER MÁS</button>
+        </article>
+
+        <article class="noticia">
+          <img src="noticia6.png" alt="Actividades institucionales">
+          <div class="fecha-noticia">29 AGO</div>
+          <p>Actividades académicas e institucionales</p>
+          <button onclick="abrirNoticia(5)">LEER MÁS</button>
+        </article>
+
+      </div>
+
+      <button class="flecha-noticias derecha" onclick="moverNoticias(1)">›</button>
+
+    </div>
+
+    <div class="puntos-noticias" id="puntosNoticias"></div>
+
+  </section>
+
+  <!-- ==============================
+       SECCIÓN SÍGUENOS
+       ============================== -->
+  <section class="seccion-siguenos">
+
+    <h2>Síguenos</h2>
+
+    <div class="redes-contenedor">
+
+      <div class="video-box">
+        <div class="video-preview">
+          <a href="https://www.youtube.com/watch?v=1fysHX-IgHo" target="_blank" rel="noopener" class="video-thumbnail">
+            <img src="https://img.youtube.com/vi/1fysHX-IgHo/maxresdefault.jpg" alt="Miniatura del video">
+            <span class="play-button">▶</span>
+          </a>
+        </div>
+
+        <a href="https://www.youtube.com/watch?v=1fysHX-IgHo"
+           class="boton-youtube"
+           target="_blank"
+           rel="noopener">
+          ▶ Ver video en YouTube
+        </a>
+      </div>
+
+      <div class="facebook-box">
+
+        <div class="facebook-titulo">Facebook</div>
+
+        <div class="facebook-contenido">
+
+          <div class="facebook-publicacion">
+            <h3>Somos TecNM</h3>
+            <p>📢 Mantente informado sobre las noticias, actividades y eventos de nuestra institución.</p>
+            <p>En el Instituto Tecnológico de Tuxtepec seguimos trabajando para nuestra comunidad estudiantil.</p>
+          </div>
+
+          <div class="facebook-publicacion">
+            <h3>Instituto Tecnológico de Tuxtepec</h3>
+            <p>🎓 Conoce nuestras actividades académicas, eventos y noticias.</p>
+          </div>
+
+          <div class="facebook-publicacion">
+            <h3>Somos TecNM 💙💚</h3>
+            <p>📚 Seguimos creciendo y avanzando juntos.</p>
+          </div>
+
+          <a href="https://www.facebook.com/SomosTecNM?ref=embed_page"
+             class="boton-facebook"
+             target="_blank">
+            Ver página de Facebook
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CARRUSEL CUADROS GRISES -->
+    <div class="carrusel-enlaces">
+
+      <button class="flecha-carrusel izquierda" onclick="moverCarrusel(-1)">‹</button>
+
+      <div class="carrusel-ventana">
+        <div class="carrusel-contenedor" id="carrusel">
+
+          <div class="cuadro-enlace">COMITE DE ETICA (CEPSI)</div>
+          <div class="cuadro-enlace">DECRETO DE CREACION DEL TECNM</div>
+          <div class="cuadro-enlace">PRONUNCIAMIENTO CERO TOLERANCIA AL HOSTIGAMIENTO Y ACOSO SEXUAL EN EL TECNM</div>
+          <div class="cuadro-enlace">PROTOCOLO PARA LA PREVENCION DE ATENCION Y SANCION AL HOSTIGAMIENTO SEXUAL Y ACOSO SEXUAL</div>
+          <div class="cuadro-enlace">CODIGO DE ETICA DE LAS PERSONAS SERVIDORAS PUBLICAS DEL GOBIERNO FEDERAL</div>
+          <div class="cuadro-enlace">CODIGO DE CONDUCTA DEL TECNOLOGICO NACIONAL DE MEXICO</div>
+
+        </div>
+      </div>
+
+      <button class="flecha-carrusel derecha" onclick="moverCarrusel(1)">›</button>
+
+    </div>
+
+  </section>
+
+  <!-- ==============================
+       SITIOS DE INTERÉS
+       ============================== -->
+  <section class="sitios-interes">
+
+    <h2>Sitios de Interés</h2>
+
+    <div class="logos-interes">
+      <a href="#"><img src="conacyt.png" alt="CONACYT"></a>
+      <a href="#"><img src="conahcyt.png" alt="CONAHCYT"></a>
+      <a href="#"><img src="inai.jpg" alt="INAI"></a>
+      <a href="#"><img src="plataforma.jpg" alt="Plataforma Nacional"></a>
+      <a href="#"><img src="contralores.png" alt="Contralores Sociales"></a>
+    </div>
+
+  </section>
+
+  <!-- ==============================
+       FOOTER AZUL
+       ============================== -->
+  <footer class="footer-principal">
+
+    <div class="footer-contenido">
+
+      <div class="footer-columna">
+        <h4>Dirección</h4>
+        <p>
+          Calzada Dr. Víctor Bravo Ahuja Núm. 561,
+          Col. Predio el Paraíso,
+          C.P. 68350,
+          San Juan Bautista Tuxtepec, Oaxaca
+        </p>
+
+        <h4>Contacto</h4>
+        <p>Email: c.tuxtepec@tecnm.mx</p>
+        <p>Conmutador: 2878756191, 2878752170, 2878751880</p>
+      </div>
+
+      <div class="footer-columna">
+        <h4>Enlaces</h4>
+        <p>Portal de Obligaciones de Transparencia</p>
+        <p>INAI</p>
+        <p>Bolsa de sugerencias</p>
+        <h4>Número de visitas</h4>
+      </div>
+
+      <div class="footer-mapa">
+        <iframe
+          src="https://www.google.com/maps?q=Tecnológico%20Nacional%20de%20México%20Campus%20Tuxtepec&output=embed"
+          width="100%"
+          height="200"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- FOOTER GUINDA -->
+  <div class="footer-gobierno">
+
+    <div class="gobierno-contenido">
+
+      <div class="gobierno-logo">
+        <img src="sep.png" alt="SEP">
+      </div>
+
+      <div>
+        <h4>Enlaces</h4>
+        <p>Datos abiertos de la SADER</p>
+        <p>Marco Jurídico</p>
+        <p>Plataforma Nacional de Transparencia</p>
+        <p>Transparencia</p>
+      </div>
+
+      <div>
+        <h4>¿Qué es gob.mx?</h4>
+        <p>Es el portal único de trámites del Gobierno de México.</p>
+        <p>Leer más</p>
+      </div>
+
+      <div>
+        <h4>Denuncia contra servidores públicos</h4>
+        <p>Síguenos</p>
+        <p>Facebook &nbsp; X &nbsp; Instagram</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ==============================
+       VENTANA LEER MÁS
+       ============================== -->
+  <div class="ventana-noticia" id="ventanaNoticia">
+    <div class="contenido-noticia">
+      <button class="cerrar-noticia" onclick="cerrarNoticia()">×</button>
+      <img id="imagenNoticia" src="" alt="">
+      <h3 id="tituloNoticia"></h3>
+      <p id="textoNoticia"></p>
+    </div>
+  </div>
+
+  <!-- ==============================
+       BOTÓN FLOTANTE EMPLEO
+       ============================== -->
+  <button class="briefcase" id="btnEmpleo" type="button" aria-label="Empleo">
+    <span class="briefcase-x">✕</span>
+  </button>
+
+  <div class="empleo-panel" id="empleoPanel">
+
+    <div class="empleo-header">
+      <span>occ</span>
+    </div>
+
+    <div class="empleo-body">
+      <h5>Buscar</h5>
+      <label>¿Qué y dónde?</label>
+      <input type="text" placeholder="Empleos en México y el mundo">
+      <button class="btn-buscar" type="button">BUSCAR</button>
+    </div>
+
+  </div>
+
+  <!-- ==============================
+       BOOTSTRAP
+       ============================== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ==============================
+       JAVASCRIPT GENERAL
+       ============================== -->
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+
+    /* ===== A+, A-, A ===== */
+    const cuerpo = document.body;
+
+    document.getElementById("aumentarTexto").addEventListener("click", function (e) {
+      e.preventDefault();
+      let tamaño = parseFloat(getComputedStyle(cuerpo).fontSize);
+      cuerpo.style.fontSize = (tamaño + 2) + "px";
+    });
+
+    document.getElementById("disminuirTexto").addEventListener("click", function (e) {
+      e.preventDefault();
+      let tamaño = parseFloat(getComputedStyle(cuerpo).fontSize);
+      cuerpo.style.fontSize = (tamaño - 2) + "px";
+    });
+
+    document.getElementById("textoNormal").addEventListener("click", function (e) {
+      e.preventDefault();
+      cuerpo.style.fontSize = "16px";
+    });
+
+
+    /* ===== MENÚS ===== */
+    const botonAlumnos = document.getElementById("botonAlumnos");
+    const menuAlumnos = document.getElementById("menuAlumnos");
+
+    const botonEgresados = document.getElementById("botonEgresados");
+    const menuEgresados = document.getElementById("menuEgresados");
+
+    const botonProteccion = document.getElementById("botonProteccion");
+    const menuProteccion = document.getElementById("menuProteccion");
+
+    botonAlumnos.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      menuAlumnos.classList.toggle("mostrar");
+      menuEgresados.classList.remove("mostrar");
+      menuProteccion.classList.remove("mostrar");
+    });
+
+    botonEgresados.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      menuEgresados.classList.toggle("mostrar");
+      menuAlumnos.classList.remove("mostrar");
+      menuProteccion.classList.remove("mostrar");
+    });
+
+    botonProteccion.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      menuProteccion.classList.toggle("mostrar");
+      menuAlumnos.classList.remove("mostrar");
+      menuEgresados.classList.remove("mostrar");
+    });
+
+    menuAlumnos.addEventListener("click", function (e) { e.stopPropagation(); });
+    menuEgresados.addEventListener("click", function (e) { e.stopPropagation(); });
+    menuProteccion.addEventListener("click", function (e) { e.stopPropagation(); });
+
+    document.addEventListener("click", function () {
+      menuAlumnos.classList.remove("mostrar");
+      menuEgresados.classList.remove("mostrar");
+      menuProteccion.classList.remove("mostrar");
+    });
+
+
+    /* ===== BOTÓN EMPLEO ===== */
+    const boton = document.getElementById("btnEmpleo");
+    const panel = document.getElementById("empleoPanel");
+
+    boton.addEventListener("click", function () {
+      panel.classList.toggle("mostrar");
+    });
+
+
+    /* ===== CARRUSEL PRINCIPAL ===== */
+    let imagenActual = 0;
+    const imagenes = document.querySelectorAll(".carrusel-imagenes img");
+    const indicadores = document.querySelectorAll(".indicadores button");
+
+    window.mostrarImagen = function (numero) {
+      imagenes.forEach(function (img) { img.style.opacity = "0"; });
+      indicadores.forEach(function (btn) { btn.classList.remove("activo"); });
+
+      imagenActual = numero;
+      imagenes[imagenActual].style.opacity = "1";
+      indicadores[imagenActual].classList.add("activo");
+    };
+
+    mostrarImagen(0);
+
+    setInterval(function () {
+      imagenActual++;
+      if (imagenActual >= imagenes.length) imagenActual = 0;
+      mostrarImagen(imagenActual);
+    }, 5000);
+
+    indicadores.forEach(function (btn, indice) {
+      btn.addEventListener("click", function () {
+        mostrarImagen(indice);
+      });
+    });
+
+
+    /* ===== CARRUSEL CUADROS GRISES ===== */
+    let posicionCuadros = 0;
+
+    window.moverCarrusel = function (direccion) {
+      const carrusel = document.getElementById("carrusel");
+      const cuadros = document.querySelectorAll(".cuadro-enlace");
+      if (!cuadros.length) return;
+
+      const ancho = cuadros[0].offsetWidth + 5;
+      const maxPos = Math.max(0, cuadros.length - 4);
+
+      posicionCuadros += direccion;
+
+      if (posicionCuadros > maxPos) posicionCuadros = 0;
+      if (posicionCuadros < 0) posicionCuadros = maxPos;
+
+      carrusel.style.transform = `translateX(-${posicionCuadros * ancho}px)`;
+    };
+
+    setInterval(function () { moverCarrusel(1); }, 4000);
+
+
+    /* ===== CARRUSEL DE NOTICIAS ===== */
+    let posicionNoticias = 0;
+
+    const informacionNoticias = [
+      {
+        imagen: "noticia1.png",
+        titulo: "Equipamiento Nuevo para la Extensión de La Bonita",
+        texto: "En el Instituto Tecnológico de Tuxtepec seguimos avanzando con acciones que se traducen en mejores condiciones para la formación profesional de nuestros estudiantes.\n\nEl día de hoy, nuestra Extensión Loma Bonita recibió seis nuevos videoproyectores..."
+      },
+      {
+        imagen: "noticia2.png",
+        titulo: "Inicio presencial de la modalidad escolarizada-sabatina",
+        texto: "Con entusiasmo, alegría y grandes expectativas, este sábado iniciamos formalmente las clases presenciales del semestre agosto–diciembre 2026..."
+      },
+      {
+        imagen: "noticia3.png",
+        titulo: "Fechas para recepción de documentos",
+        texto: "Se dieron a conocer las fechas correspondientes para la recepción de documentos relacionados con la elaboración del certificado."
+      },
+      {
+        imagen: "noticia4.png",
+        titulo: "Firma de Acuerdo de Vinculación Institucional",
+        texto: "Se llevó a cabo la firma de un acuerdo de vinculación institucional con el Museo Antropológico de Xalapa."
+      },
+      {
+        imagen: "noticia5.png",
+        titulo: "Rabbit's run 5.1k",
+        texto: "🎉🐇💙 ¡SEGUIMOS CELEBRANDO NUESTROS 51 AÑOS! ..."
+      },
+      {
+        imagen: "noticia6.png",
+        titulo: "Actividades académicas e institucionales",
+        texto: "Se dieron a conocer diferentes actividades académicas e institucionales."
+      }
+    ];
+
+    window.moverNoticias = function (direccion) {
+      const carrusel = document.getElementById("noticiasCarrusel");
+      const noticia = carrusel.querySelector(".noticia");
+      if (!noticia) return;
+
+      const ancho = noticia.offsetWidth + 20;
+
+      posicionNoticias += direccion;
+
+      if (posicionNoticias < 0) posicionNoticias = 0;
+      if (posicionNoticias > informacionNoticias.length - 4) {
+        posicionNoticias = informacionNoticias.length - 4;
+      }
+
+      carrusel.scrollTo({
+        left: posicionNoticias * ancho,
+        behavior: "smooth"
+      });
+
+      actualizarPuntosNoticias();
+    };
+
+    function crearPuntosNoticias() {
+      const contenedor = document.getElementById("puntosNoticias");
+      contenedor.innerHTML = "";
+
+      for (let i = 0; i <= informacionNoticias.length - 4; i++) {
+        const punto = document.createElement("span");
+        punto.classList.add("punto-noticia");
+        if (i === 0) punto.classList.add("activo");
+
+        punto.addEventListener("click", function () {
+          posicionNoticias = i;
+          const carrusel = document.getElementById("noticiasCarrusel");
+          const noticia = carrusel.querySelector(".noticia");
+          const ancho = noticia.offsetWidth + 20;
+
+          carrusel.scrollTo({
+            left: posicionNoticias * ancho,
+            behavior: "smooth"
+          });
+
+          actualizarPuntosNoticias();
+        });
+
+        contenedor.appendChild(punto);
+      }
+    }
+
+    function actualizarPuntosNoticias() {
+      const puntos = document.querySelectorAll(".punto-noticia");
+      puntos.forEach(function (punto, indice) {
+        punto.classList.remove("activo");
+        if (indice === posicionNoticias) punto.classList.add("activo");
+      });
+    }
+
+    window.abrirNoticia = function (numero) {
+      const noticia = informacionNoticias[numero];
+      document.getElementById("imagenNoticia").src = noticia.imagen;
+      document.getElementById("imagenNoticia").alt = noticia.titulo;
+      document.getElementById("tituloNoticia").textContent = noticia.titulo;
+      document.getElementById("textoNoticia").textContent = noticia.texto;
+      document.getElementById("ventanaNoticia").style.display = "flex";
+    };
+
+    window.cerrarNoticia = function () {
+      document.getElementById("ventanaNoticia").style.display = "none";
+    };
+
+    document.getElementById("ventanaNoticia").addEventListener("click", function (event) {
+      if (event.target === this) cerrarNoticia();
+    });
+
+    crearPuntosNoticias();
+
+  });
+  </script>
+
+</body>
+</html>

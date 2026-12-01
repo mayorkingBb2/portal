@@ -1,0 +1,752 @@
+:root {
+  --wine: #60102e;
+  --blue: #1B396A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: Montserrat, Arial, sans-serif;
+  color: #121212;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ==============================
+   BARRA GOBIERNO
+   ============================== */
+.government-bar {
+  height: 58px;
+  background: var(--wine);
+  color: white;
+  padding: 0 3%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.government-brand {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.government-brand img {
+  height: 90px;
+  width: auto;
+  display: block;
+}
+
+.government-bar nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  height: 100%;
+}
+
+.government-bar nav a {
+  color: white;
+  font-size: 15px;
+}
+
+
+/* ==============================
+   LOGOS INSTITUCIONALES
+   ============================== */
+.identity-row {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 5px 15px 5px 15px;
+}
+
+.brands {
+  display: flex;
+  align-items: center;
+  color: var(--wine);
+}
+
+.education {
+  display: flex;
+  align-items: center;
+}
+
+.education img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.divider {
+  height: 40px;
+  width: 2px;
+  background: #ba982d;
+  margin-left: 15px;
+  margin-right: 12px;
+}
+
+.tecnm-mark {
+  display: flex;
+  align-items: center;
+}
+
+.tecnm-mark img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+
+/* ==============================
+   ACCESOS RÁPIDOS
+   ============================== */
+.quick-actions {
+  color: var(--blue);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  font-size: 14px;
+}
+
+.quick-actions a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.quick-actions img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+}
+
+
+/* ==============================
+   BUSCADOR Y MENÚ SECUNDARIO
+   ============================== */
+.utility-row {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.utility-row input {
+  height: 30px;
+  width: 230px;
+  border: 1px solid #d6dde6;
+  padding: 3px 8px;
+  font-size: 14px;
+}
+
+.utility-row nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+
+/* ==============================
+   MENÚ ALUMNOS
+   ============================== */
+.dropdown-alumnos {
+  position: relative;
+  display: inline-block;
+}
+
+.menu-alumnos {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 180px;
+  z-index: 9999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.menu-alumnos a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.menu-alumnos a:hover {
+  background-color: #eeeeee;
+}
+
+.menu-alumnos.mostrar {
+  display: block;
+}
+
+
+/* ==============================
+   MENÚ EGRESADOS
+   ============================== */
+.dropdown-egresados {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-egresados > a {
+  color: #333;
+  cursor: pointer;
+}
+
+.menu-egresados {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 200px;
+  background-color: white;
+  z-index: 999999;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.menu-egresados a {
+  display: block;
+  padding: 12px 15px;
+  color: #333 !important;
+  background-color: white;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.menu-egresados a:hover {
+  background-color: #eeeeee;
+}
+
+.menu-egresados.mostrar {
+  display: block !important;
+}
+
+
+/* ==============================
+   MENÚ PROTECCIÓN
+   ============================== */
+.dropdown-proteccion {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-proteccion > a {
+  cursor: pointer;
+}
+
+.menu-proteccion {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 220px;
+  background-color: white;
+  z-index: 999999;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.menu-proteccion a {
+  display: block;
+  padding: 12px 15px;
+  color: #333 !important;
+  background-color: white;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.menu-proteccion a:hover {
+  background-color: #eeeeee;
+}
+
+.menu-proteccion.mostrar {
+  display: block !important;
+}
+
+.flecha-menu {
+  display: inline-block;
+  margin-left: 5px;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid black;
+}
+
+
+/* ==============================
+   MENÚ PRINCIPAL
+   ============================== */
+.main-nav {
+  min-height: 40px;
+  background: var(--blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 10px 15px;
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.main-nav a {
+  color: white;
+}
+
+.main-nav .home {
+  font-size: 20px;
+}
+
+
+/* ==============================
+   MENÚ CONÓCENOS
+   ============================== */
+.menu-conocenos {
+  position: relative;
+  display: inline-block;
+}
+
+.conocenos-btn {
+  color: white;
+  display: block;
+  padding: 5px 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.submenu-conocenos {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 230px;
+  background-color: var(--blue);
+  display: none;
+  z-index: 9999;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
+}
+
+.submenu-conocenos a {
+  display: block;
+  padding: 10px 15px;
+  color: white;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.submenu-conocenos a:hover {
+  background-color: #162f57;
+}
+
+.menu-conocenos:hover .submenu-conocenos {
+  display: block;
+}
+
+
+/* ==============================
+   MENÚ CARRERAS
+   ============================== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown > a {
+  color: white;
+  padding: 5px 0;
+  display: block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--blue);
+  min-width: 260px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  display: block;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #162f57;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+/* ==============================
+   SECCIÓN MISIÓN Y VISIÓN
+   ============================== */
+.mision-vision {
+  width: 100%;
+  padding: 50px 8% 60px;
+  background-color: white;
+}
+
+.piramide-contenedor {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.piramide-contenedor img {
+  width: 300px;
+  max-width: 90%;
+  height: auto;
+  display: block;
+}
+
+.tabla-mision-vision {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #d6d6d6;
+}
+
+.columna-mv {
+  padding: 35px 40px;
+  background-color: #ffffff;
+}
+
+.columna-mv:first-child {
+  border-right: 1px solid #d6d6d6;
+}
+
+.columna-mv h2 {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #162f57;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.columna-mv p {
+  margin: 0;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+
+/* ==============================
+   SITIOS DE INTERÉS
+   ============================== */
+.sitios-interes {
+  background-color: #f8f8f8;
+  padding: 10px 0 20px;
+  text-align: center;
+}
+
+.sitios-interes h2 {
+  font-size: 18px;
+  font-weight: normal;
+  color: #777;
+  margin: 0 0 10px;
+}
+
+.logos-interes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.logos-interes a {
+  width: 160px;
+  height: 70px;
+  background-color: white;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logos-interes img {
+  max-width: 120px;
+  max-height: 50px;
+  object-fit: contain;
+}
+
+
+/* ==============================
+   FOOTER AZUL
+   ============================== */
+.footer-principal {
+  background-color: #203f73;
+  color: white;
+  width: 100%;
+  padding: 10px 25px 30px;
+}
+
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  width: 100%;
+}
+
+.footer-columna {
+  width: 25%;
+}
+
+.footer-columna h4 {
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.footer-columna p {
+  font-size: 9px;
+  margin: 5px 0;
+}
+
+.footer-mapa {
+  width: 50%;
+}
+
+.footer-mapa iframe {
+  width: 100%;
+  height: 200px;
+  border: 0;
+}
+
+
+/* ==============================
+   FOOTER GUINDA
+   ============================== */
+.footer-gobierno {
+  background-color: #650d32;
+  color: white;
+  width: 100%;
+  padding: 12px 30px;
+}
+
+.gobierno-contenido {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+.gobierno-contenido > div {
+  flex: 1;
+}
+
+.gobierno-contenido h4 {
+  font-size: 10px;
+  margin: 5px 0;
+}
+
+.gobierno-contenido p {
+  font-size: 8px;
+  margin: 4px 0;
+}
+
+.gobierno-logo {
+  display: flex;
+  align-items: center;
+}
+
+.gobierno-logo img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+
+/* ==============================
+   BOTÓN FLOTANTE EMPLEO
+   ============================== */
+.briefcase {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background: #1a3a8f;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.briefcase:hover {
+  transform: scale(1.08);
+}
+
+.briefcase-x {
+  font-size: 22px;
+  font-weight: 300;
+  color: white;
+}
+
+.empleo-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 90px;
+  width: 320px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  z-index: 9998;
+  display: none;
+}
+
+.empleo-panel.mostrar {
+  display: block;
+}
+
+.empleo-header {
+  height: 55px;
+  background: #0645ad;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.empleo-body {
+  background: #0645ad;
+  padding: 15px;
+  color: white;
+}
+
+.empleo-body h5 {
+  margin-top: 0;
+}
+
+.empleo-body input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 3px;
+  margin: 5px 0 10px;
+}
+
+.btn-buscar {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background: #f32968;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+/* ==============================
+   RESPONSIVO
+   ============================== */
+@media (max-width: 1000px) {
+  .quick-actions { display: none; }
+  .utility-row nav { display: none; }
+  .identity-row { justify-content: center; }
+  .logos-interes { flex-wrap: wrap; }
+}
+
+@media (max-width: 768px) {
+
+  .government-bar { height: 50px; padding: 0 15px; }
+  .government-brand img { height: 70px; }
+  .government-bar nav { gap: 12px; }
+  .government-bar nav a { font-size: 12px; }
+
+  .identity-row { min-height: 70px; padding: 5px; }
+  .education img, .tecnm-mark img { height: 42px; }
+  .divider { height: 35px; margin-left: 10px; margin-right: 7px; }
+
+  .utility-row { display: none; }
+
+  .main-nav {
+    justify-content: flex-start;
+    overflow-x: auto;
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .mision-vision { padding: 35px 20px 45px; }
+  .piramide-contenedor img { width: 240px; }
+
+  .tabla-mision-vision { grid-template-columns: 1fr; }
+  .columna-mv { padding: 30px 25px; }
+  .columna-mv:first-child {
+    border-right: none;
+    border-bottom: 1px solid #d6d6d6;
+  }
+  .columna-mv h2 { font-size: 23px; }
+  .columna-mv p { font-size: 15px; line-height: 1.7; }
+
+  .logos-interes { flex-wrap: wrap; gap: 10px; }
+  .logos-interes a { width: 140px; height: 65px; }
+
+  .footer-contenido { flex-direction: column; }
+  .footer-columna, .footer-mapa { width: 100%; }
+  .footer-mapa iframe { height: 180px; }
+
+  .gobierno-contenido { flex-direction: column; gap: 15px; }
+  .gobierno-contenido > div { width: 100%; }
+
+  .empleo-panel { right: 10px; bottom: 85px; width: calc(100% - 20px); max-width: 320px; }
+}
+
+@media (max-width: 480px) {
+  .government-bar { padding: 0 10px; }
+  .government-brand img { height: 60px; }
+  .government-bar nav { gap: 8px; }
+  .government-bar nav a { font-size: 10px; }
+
+  .brands { transform: scale(0.85); transform-origin: left center; }
+
+  .sitios-interes { padding-left: 10px; padding-right: 10px; }
+  .logos-interes a { width: 130px; height: 60px; }
+
+  .briefcase { right: 12px; bottom: 12px; width: 50px; height: 50px; }
+  .briefcase-x { font-size: 18px; }
+}
